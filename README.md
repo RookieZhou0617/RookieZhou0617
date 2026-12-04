@@ -1,67 +1,98 @@
 <p align="center">
-  <img src="assets/hello-jason-editorial-v1.jpg" alt="The Jason Edition — illustrated portrait of Jason (Wenjie Zhou) on cream paper with lavender brushstrokes and orange accents. Hello, I'm Jason. A little research. A little side quest. Shanghai, code, music and games." width="100%" />
+  <img src="assets/hello-jason-editorial-v1.jpg" alt="The Jason Edition. An illustrated portrait of Jason (Wenjie Zhou) on cream paper with lavender and orange accents. A little research. A little side quest." width="100%" />
 </p>
 
 <p align="center">
-  <b>English</b> · <a href="README_CN.md">中文</a> · <a href="https://jasonwenjie.com/">Personal website ↗</a> · <a href="mailto:zhouwenjie_0617@163.com">Say hello ↗</a>
+  <sub><b>English</b>&hairsp;·&hairsp;<a href="README_CN.md">中文</a>&hairsp;·&hairsp;<a href="https://jasonwenjie.com/">jasonwenjie.com&#8239;↗</a>&hairsp;·&hairsp;<a href="mailto:zhouwenjie_0617@163.com">Say hello&#8239;↗</a></sub>
 </p>
 
-## Hey, I'm Jason 👋
+<p align="center">
+  <strong>Wenjie Zhou (周文杰) · Shanghai · MSc Applied Statistics, SUFE ’27</strong>
+</p>
 
-**Wenjie Zhou (周文杰) · Shanghai · Applied Statistics @ Shanghai University of Finance and Economics**
+<p align="center">
+  I study graph learning and fraud detection at Shanghai University of Finance and Economics. I have ADHD, and curiosity keeps me building new things with AI (I’m also a Gemini ♊).
+</p>
 
-I'm a master's student graduating in 2027. I spend time on graph learning and fraud detection, build things with AI, and get curious about a lot of things. I have ADHD; there's room here for all those interests. Also a Gemini, for anyone keeping track. ♊
+<p align="center"><em>What I'm working on is easy to answer. What I'll get curious about next? Less so.</em></p>
 
-*What I'm working on is easy to answer. What I'll get curious about next? Less so.*
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial-rule-dark.svg" />
+    <img src="assets/editorial-rule-light.svg" alt="" width="720" />
+  </picture>
+</p>
 
-🌐 [Visit my personal website](https://jasonwenjie.com/) — more projects, music, and side quests.
+## 01 / Field Notes
 
-## 🛠️ Currently tinkering with
+- **01 · Research** — I’m maintaining my thesis repo and making it easier to follow what company relationships can add to fraud detection.
+- **02 · Building tools** — I tend to build a tool while doing the work it’s meant to help with. That’s how I ended up automating a daily metrics report at Duxiaoman.
+- **03 · Working with agents** — I use Codex, Claude Code and Antigravity and experiment with getting multiple agents to work together. I’m also exploring Pi as a personal agent that can fit the way I work.
 
-Right now, I'm maintaining **my thesis repo** and making the research easier to follow. Along the way, I've built reusable skills for thesis writing, polishing and references.
+| Focus | Toolkit |
+| :--- | :--- |
+| Research | Graph learning, temporal evaluation, PyTorch |
+| Data & Risk | Financial fraud, risk modeling, Python, SQL, scikit-learn |
+| AI Workflow | Codex, Claude Code, Antigravity, Pi |
 
-I often end up building a tool while working on the task it was meant to help with. Academic work led to those skills; analyzing business metrics led to an automated daily report at Duxiaoman. I like asking: could this go a little more smoothly next time?
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial-rule-dark.svg" />
+    <img src="assets/editorial-rule-light.svg" alt="" width="720" />
+  </picture>
+</p>
 
-That's what I enjoy about **VibeCoding with Codex and Claude Code**. Now I'm exploring personal agents like **Pi**: could the little tools I build for myself become part of an agent that understands how I work?
+## 02 / Research
 
-## 🔎 A question I've been working on
+<p align="center">
+  <a href="https://github.com/RookieZhou0617/risk-aware-financial-fraud-detection">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="assets/research-card-en-dark.svg" />
+      <img src="assets/research-card-en-light.svg" alt="Master’s thesis: A company has a story. So do its connections. Explore the financial fraud detection project." width="720" />
+    </picture>
+  </a>
+</p>
 
-### [What can a company's connections tell us about fraud? ↗](https://github.com/RookieZhou0617/risk-aware-financial-fraud-detection)
-
-Financial data and annual reports already tell us a lot. My master's thesis asks what corporate relations can add once we understand a company's own signals. I combine financial data, text and company history, then explore the extra information carried by a graph.
-
-The repo shares the method, results and uncertainty, plus a small synthetic PyTorch demo. The graph helps in some settings and hurts in others; those mixed results are part of the story.
+What can a company’s connections tell us about fraud once we account for its own financial data, annual reports and history? My thesis studies what the corporate graph adds. The repo shares the method, results and a small PyTorch demo with synthetic data.
 
 [Explore the project](https://github.com/RookieZhou0617/risk-aware-financial-fraud-detection) · [Try the demo](https://github.com/RookieZhou0617/risk-aware-financial-fraud-detection/tree/main/examples) · [Results & limitations](https://github.com/RookieZhou0617/risk-aware-financial-fraud-detection/blob/main/docs/experiments.md)
 
-This interest goes back to my undergraduate studies at the **University of Jinan**, where I explored telecom fraud detection with graph neural networks and ensemble learning. Class imbalance and fraud detection have followed me from one thesis to the next.
+> [!NOTE]
+> Graph information helps in some settings and can hurt performance in others through negative transfer.
+
+I began exploring fraud detection and class imbalance as an undergraduate at the **University of Jinan**, where I worked on telecom fraud detection with graph neural networks and ensemble learning.
 
 <details>
 <summary><b>A little industry context</b></summary>
 
 <p>
   <a href="https://www.xfgroup.com/"><img src="assets/brands/xinfei-tile.png" alt="Xinfei Technology" width="96" height="36" /></a>
-  &nbsp;
   <a href="https://home.baidu.com/"><img src="assets/brands/baidu-tile.png" alt="Baidu" width="96" height="36" /></a>
-  &nbsp;
   <a href="https://www.duxiaoman.com/"><img src="assets/brands/duxiaoman-tile.png" alt="Duxiaoman" width="96" height="36" /></a>
 </p>
 
-I've interned in risk-related roles at **Xinfei Technology, Baidu and Duxiaoman**, working across risk modeling, content safety and risk strategy. My usual toolkit includes **Python, PyTorch, scikit-learn and SQL**.
+I’ve interned in risk-related roles at **Xinfei Technology, Baidu and Duxiaoman**, working across risk modeling, content safety and risk strategy.
 
 </details>
 
-## 🎮 Away from the code
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial-rule-dark.svg" />
+    <img src="assets/editorial-rule-light.svg" alt="" width="720" />
+  </picture>
+</p>
 
-| In the mood for… | You'll find me… |
+## 03 / Away from the Code
+
+| Interest | You’ll find me… |
 | :--- | :--- |
-| **A game** | Playing **League of Legends / Honor of Kings**, usually support or ADC. I enjoy shot-calling and making decisions. Rank gains sold separately. |
-| **A match** | Following **NBA, esports or tennis**. **Luka Dončić** is a favorite. |
-| **A rabbit hole** | Browsing **Bilibili**, checking out a new tool, or getting interested in something else entirely. |
-| **A soundtrack** | Somewhere between **陶喆 / 方大同**, **C-BLOCK / 王以太**, and the next song in my playlist. |
+| Games | League of Legends or Honor of Kings. *Support brain. ADC hands.* |
+| Sports | NBA, esports or tennis. Luka Dončić is a favorite. |
+| Rabbit holes | Bilibili, a new tool, or whatever catches my eye next. |
+| Music | Picking the next track from the mixtape below. |
 
 <p align="center">
-  <img src="assets/mixtape.gif" alt="From my playlist: R&amp;B, hip-hop, folk, rock and pop. A decorative animated mixtape, not live listening status." width="680" />
+  <img src="assets/mixtape.gif" alt="An animated mixtape featuring R&amp;B, hip-hop, folk, rock and pop." width="680" />
 </p>
 
 <details>
@@ -78,16 +109,19 @@ Song recommendations are always welcome.
 
 </details>
 
-## 💬 Say hello
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="assets/editorial-rule-dark.svg" />
+    <img src="assets/editorial-rule-light.svg" alt="" width="720" />
+  </picture>
+</p>
 
-Graph learning, AI coding, a good song, or the last game you watched — happy to chat.
+## 04 / Say Hello
 
-**Email:** [zhouwenjie_0617@163.com](mailto:zhouwenjie_0617@163.com) · **WeChat:** `zwj18602116768`
+Happy to talk graph learning, AI coding, a good song or the last game you watched.
 
-<details>
-<summary>More ways to reach me</summary>
+**Email** · [zhouwenjie_0617@163.com](mailto:zhouwenjie_0617@163.com)\
+**Website** · [jasonwenjie.com](https://jasonwenjie.com/)\
+**WeChat** · `zwj18602116768`
 
-- **Phone:** +86 18602116768
-- **QQ:** 2913398329
-
-</details>
+<p align="center"><sub>THE JASON EDITION · SHANGHAI · A LITTLE RESEARCH, A LITTLE SIDE QUEST</sub></p>

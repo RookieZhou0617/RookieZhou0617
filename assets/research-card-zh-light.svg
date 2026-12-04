@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 720 250" width="720" height="250" role="img" aria-label="硕士论文研究：企业有自己的故事，关系里又藏着什么？结合财务数据、年报文本、企业历史与企业关系图进行造假检测研究。">
+  <rect x="1" y="1" width="718" height="248" rx="16" fill="#f5f1e8" stroke="#cdc6b9" stroke-width="1.5"/>
+  <ellipse cx="566" cy="128" rx="116" ry="86" fill="#d7c9f0" opacity="0.28"/>
+
+  <!-- Subtle top-right spark -->
+  <g stroke="#eb7840" stroke-width="1.4" stroke-linecap="round" opacity="0.9">
+    <line x1="686" y1="24" x2="686" y2="38"/>
+    <line x1="679" y1="31" x2="693" y2="31"/>
+    <line x1="681" y1="26" x2="691" y2="36"/>
+    <line x1="681" y1="36" x2="691" y2="26"/>
+  </g>
+
+  <!-- Left editorial copy -->
+  <circle cx="43" cy="41" r="4" fill="#6842c7"/>
+  <text x="55" y="45" font-family="ui-monospace, SFMono-Regular, 'PingFang SC', sans-serif" font-size="12.5" font-weight="600" letter-spacing="1.2" fill="#6842c7">FIG. 01 · 硕士论文研究</text>
+
+  <text x="38" y="90" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif" font-size="28" font-weight="700" fill="#292722">企业有自己的故事，</text>
+  <text x="38" y="134" font-family="'Songti SC', 'Noto Serif SC', Georgia, serif" font-size="28" font-weight="700" fill="#292722">关系里又藏着什么？</text>
+
+  <text x="38" y="166" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="14" fill="#68635b">财务 · 年报文本 · 历史轨迹  ×  企业关系图</text>
+
+  <rect x="38" y="188" width="164" height="36" rx="18" fill="#292722"/>
+  <text x="120" y="211" text-anchor="middle" font-family="-apple-system, BlinkMacSystemFont, 'PingFang SC', 'Microsoft YaHei', sans-serif" font-size="13.5" font-weight="600" fill="#f5f1e8">逛逛研究项目  ↗</text>
+
+  <text x="218" y="211" font-family="ui-monospace, SFMono-Regular, 'PingFang SC', sans-serif" font-size="12" fill="#68635b">PyTorch 示例 · 严格时序评估</text>
+
+  <!-- Right corporate graph diagram -->
+  <g stroke="#9b89c4" stroke-width="1.5" fill="none">
+    <path d="M563 126 L482 64 L466 156 L563 126 L636 54 L662 154 L563 126 L600 208 L466 156 M482 64 L636 54"/>
+    <path d="M482 64 L600 208 M636 54 L466 156" stroke-dasharray="4 5" opacity="0.8"/>
+  </g>
+  <g fill="#d7c9f0" stroke="#62419b" stroke-width="1.8">
+    <circle cx="482" cy="64" r="14"/>
+    <circle cx="466" cy="156" r="10"/>
+    <circle cx="636" cy="54" r="11"/>
+    <circle cx="662" cy="154" r="16"/>
+    <circle cx="600" cy="208" r="12"/>
+  </g>
+  <circle cx="662" cy="154" r="5.5" fill="#eb7840"/>
+  <circle cx="563" cy="126" r="41" fill="#f5f1e8" stroke="#6842c7" stroke-width="2"/>
+  <text x="563" y="131" text-anchor="middle" font-family="'Songti SC', 'PingFang SC', serif" font-size="14" font-weight="600" fill="#50308c">企业自身</text>
+</svg>
